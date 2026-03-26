@@ -37,11 +37,6 @@ This is my personal portfolio website developed to showcase my skills, projects,
 
 ---
 
-## 🔗 Live Demo
-👉 https://manassahoo8824.github.io
-
----
-
 ## 📬 Contact
 - 📧 Email: manassahoo921@gmail.com
 - 🔗 GitHub: https://github.com/manassahoo8824
